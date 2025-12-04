@@ -1,0 +1,57 @@
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Dependencies
+node_modules/
+yarn.lock
+pnpm-lock.yaml
+
+# Uploaded files and RAG data
+rag_data/
+uploads/
+*.pdf
+*.docx
+*.xlsx
+*.xls
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# ChromaDB data (if running locally)
+chroma_data/
+*.db
+*.sqlite
+*.sqlite3
+
+# Build files
+dist/
+build/
+.cache/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# file uploads
+post.txt
+text.txt
