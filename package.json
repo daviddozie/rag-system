@@ -1,7 +1,7 @@
 {
   "name": "rag-system",
   "version": "1.0.0",
-  "description": "",
+  "description": "Created with Forjex CLI",
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
@@ -21,5 +21,14 @@
     "multer": "^2.0.2",
     "pdf-parse": "^2.4.5",
     "xlsx": "^0.18.5"
-  }
+  },
+  "devDependencies": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/daviddozie/rag-system.git"
+  },
+  "bugs": {
+    "url": "https://github.com/daviddozie/rag-system/issues"
+  },
+  "homepage": "https://github.com/daviddozie/rag-system#readme"
 }
